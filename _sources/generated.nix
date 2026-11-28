@@ -56,17 +56,17 @@
   };
   kernelsu-main = {
     pname = "kernelsu-main";
-    version = "eeb3bbf8359434f5596b8a7875b54ac4e5fc5495";
+    version = "339c2ac700e71ed2f33067dab137fc5a74b56725";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "eeb3bbf8359434f5596b8a7875b54ac4e5fc5495";
+      rev = "339c2ac700e71ed2f33067dab137fc5a74b56725";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-GaTANw4sWTd0XkSFmHhzWY+QwQhO30/S9VYondRkW84=";
+      sha256 = "sha256-vTVnFfte01oQeLBT74rMAW/dXHFEVvHxlNJCrpUdYWw=";
     };
-    date = "2026-11-26";
+    date = "2026-11-28";
   };
   kernelsu-main-revision-code = {
     pname = "kernelsu-main-revision-code";
