@@ -56,17 +56,17 @@
   };
   kernelsu-main = {
     pname = "kernelsu-main";
-    version = "4fa3fc726a2f21a62c6a13601027ec32bdc2ff57";
+    version = "3435170b47730b49f13ef7523db479bb6ea727d0";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "4fa3fc726a2f21a62c6a13601027ec32bdc2ff57";
+      rev = "3435170b47730b49f13ef7523db479bb6ea727d0";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-4i4GZq2B27FlrSZpR6tx/Jrn51BEFd+ZF5+swyuiNLk=";
+      sha256 = "sha256-cbuReFIGHOvXg/V3ZOMXL/ON/96F2apmpU44cDv9D78=";
     };
-    date = "2026-12-03";
+    date = "2026-12-04";
   };
   kernelsu-main-revision-code = {
     pname = "kernelsu-main-revision-code";
@@ -111,17 +111,17 @@
   };
   susfs-android14-5_15 = {
     pname = "susfs-android14-5_15";
-    version = "6334065830d70ff3a20e41937d838a2d764b7bcb";
+    version = "55e5a2f24469b1dfb0effe34e2dbcc5e77192f16";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "6334065830d70ff3a20e41937d838a2d764b7bcb";
+      rev = "55e5a2f24469b1dfb0effe34e2dbcc5e77192f16";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-AT/SgUTiVdBcEAJMMjBKklEJnbH4KfY+jb3PcD+Q4Pw=";
+      sha256 = "sha256-yeOvaYrqawMGpYlDb1FZxcdCb074rnM4KgCdNkD2zqE=";
     };
-    date = "2026-12-04";
+    date = "2026-12-05";
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
