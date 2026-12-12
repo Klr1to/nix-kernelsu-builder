@@ -85,7 +85,7 @@
     },
     "kernelsu-main": {
         "cargoLock": null,
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "extract": null,
         "name": "kernelsu-main",
         "passthru": null,
@@ -95,13 +95,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "419f6772d3a9f6c592f7135ebb19e477b6ff904b",
-            "sha256": "sha256-qVMyGjm/9ozO1hdkFKj+d5X0YnHjBHCEoYUi9ANDJP0=",
+            "rev": "bc3c423f98791c7c8e0932a9a7f2dd084351fd4d",
+            "sha256": "sha256-KsarYnq73G8UD99mG3/fEAbECGl3a+3KyFfyEUa9wGY=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/tiann/KernelSU.git"
         },
-        "version": "419f6772d3a9f6c592f7135ebb19e477b6ff904b"
+        "version": "bc3c423f98791c7c8e0932a9a7f2dd084351fd4d"
     },
     "kernelsu-main-revision-code": {
         "cargoLock": null,
@@ -116,7 +116,7 @@
             "type": "url",
             "url": "https://example.com"
         },
-        "version": "32680"
+        "version": "32767"
     },
     "kernelsu-next": {
         "cargoLock": null,
