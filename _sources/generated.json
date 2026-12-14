@@ -196,7 +196,7 @@
     },
     "wildplus-kernel-patches": {
         "cargoLock": null,
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "extract": null,
         "name": "wildplus-kernel-patches",
         "passthru": null,
@@ -208,11 +208,11 @@
             "name": null,
             "owner": "WildPlusKernel",
             "repo": "kernel_patches",
-            "rev": "70c394f16d82b0f85a4f07617630d82dde6d203c",
-            "sha256": "sha256-jIADcxrIClVwqcEWT8k+YoCQ7zsAlsX6IVm/35W1eKo=",
+            "rev": "c25b0bc52b1dd533db5152c194eba4b6ce262ce0",
+            "sha256": "sha256-79nYoZ47gudAKLbiQP8v4RAQAcCAo3hYWBBIZCEL4tc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "70c394f16d82b0f85a4f07617630d82dde6d203c"
+        "version": "c25b0bc52b1dd533db5152c194eba4b6ce262ce0"
     }
 }
