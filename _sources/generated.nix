@@ -125,14 +125,14 @@
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
-    version = "c25b0bc52b1dd533db5152c194eba4b6ce262ce0";
+    version = "14baf6a7b405cb60405cbbed4dfa6909003cca33";
     src = fetchFromGitHub {
       owner = "WildPlusKernel";
       repo = "kernel_patches";
-      rev = "c25b0bc52b1dd533db5152c194eba4b6ce262ce0";
+      rev = "14baf6a7b405cb60405cbbed4dfa6909003cca33";
       fetchSubmodules = false;
-      sha256 = "sha256-79nYoZ47gudAKLbiQP8v4RAQAcCAo3hYWBBIZCEL4tc=";
+      sha256 = "sha256-munfnA18RCftb5ZDEGYlWZII3MztHwbROKmxPJc4FF0=";
     };
-    date = "2026-12-14";
+    date = "2026-12-17";
   };
 }
