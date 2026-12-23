@@ -56,17 +56,17 @@
   };
   kernelsu-main = {
     pname = "kernelsu-main";
-    version = "dc48a9d7b929957d5d0204390aaa1d4f6e37f8e6";
+    version = "a142d89611cdc1accbb633da050fee30673f4a2b";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "dc48a9d7b929957d5d0204390aaa1d4f6e37f8e6";
+      rev = "a142d89611cdc1accbb633da050fee30673f4a2b";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Zj9dsDMC4iiygW+0P4qXx4Ky3kyLi5cQkkKjbsgKnPc=";
+      sha256 = "sha256-AgzAuKAIJc+jIIHxOui/FXKjCosw474YBxByzwUj3ds=";
     };
-    date = "2026-12-21";
+    date = "2026-12-23";
   };
   kernelsu-main-revision-code = {
     pname = "kernelsu-main-revision-code";
@@ -125,14 +125,14 @@
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
-    version = "ea31ce95ddeaaab38862b07ba021cdb412e127e0";
+    version = "73a9e892e50440425f4878feb0881c85eb6b91ea";
     src = fetchFromGitHub {
       owner = "WildPlusKernel";
       repo = "kernel_patches";
-      rev = "ea31ce95ddeaaab38862b07ba021cdb412e127e0";
+      rev = "73a9e892e50440425f4878feb0881c85eb6b91ea";
       fetchSubmodules = false;
-      sha256 = "sha256-vM2ozyWrZ/smplO2DacrN5N3S7GdyNTcdfPJONzLBfE=";
+      sha256 = "sha256-qShRGNmVglq4zNiS3/vvrLxMKEo11DeF3/avs3TX6ME=";
     };
-    date = "2026-12-20";
+    date = "2026-12-23";
   };
 }
