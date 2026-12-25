@@ -111,17 +111,17 @@
   };
   susfs-android14-5_15 = {
     pname = "susfs-android14-5_15";
-    version = "4a8bc82d268a92045e6102ba902790c8193b6bdf";
+    version = "65b1bbeb2eceec20f877f4dc7ad181b8dbc46141";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "4a8bc82d268a92045e6102ba902790c8193b6bdf";
+      rev = "65b1bbeb2eceec20f877f4dc7ad181b8dbc46141";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Jgmz+yZvPDMG2hkgPEvxMwlUudkDa4yucZiLwdhm9Hc=";
+      sha256 = "sha256-DUf5aTOZUW3TSSF6E0ndfqmc6KfMHOeocngJgRIq7Qw=";
     };
-    date = "2026-12-18";
+    date = "2026-12-24";
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
