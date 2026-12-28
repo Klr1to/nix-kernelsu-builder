@@ -85,7 +85,7 @@
     },
     "kernelsu-main": {
         "cargoLock": null,
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "extract": null,
         "name": "kernelsu-main",
         "passthru": null,
@@ -95,13 +95,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "11cfc23265e6ba30b03134492932e062aed378ba",
-            "sha256": "sha256-0Qe0sEVGtfwX45swHcC6Rq1xwMW8JoTdcWaMgbceVK0=",
+            "rev": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20",
+            "sha256": "sha256-AQzyySdMFzwce5d4qhnxFKXHC4H5/rSThqirQyPvwUc=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/tiann/KernelSU.git"
         },
-        "version": "11cfc23265e6ba30b03134492932e062aed378ba"
+        "version": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20"
     },
     "kernelsu-main-revision-code": {
         "cargoLock": null,
@@ -208,11 +208,11 @@
             "name": null,
             "owner": "WildPlusKernel",
             "repo": "kernel_patches",
-            "rev": "7f5ba866e73342202c57ab5ad5f158dc293a504b",
-            "sha256": "sha256-3Tj9onVFKtYXy94aVfCtnb/SU/FXR11QKDfNmPIsQ2w=",
+            "rev": "9200df190a872d735d2c8ea41c691926bb094539",
+            "sha256": "sha256-SQIe3e1G0jng/zcXwL5yb6n0o5K/syZl6RQRCJN8A/4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "7f5ba866e73342202c57ab5ad5f158dc293a504b"
+        "version": "9200df190a872d735d2c8ea41c691926bb094539"
     }
 }
