@@ -85,7 +85,7 @@
     },
     "kernelsu-main": {
         "cargoLock": null,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "extract": null,
         "name": "kernelsu-main",
         "passthru": null,
@@ -95,13 +95,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20",
-            "sha256": "sha256-AQzyySdMFzwce5d4qhnxFKXHC4H5/rSThqirQyPvwUc=",
+            "rev": "747fc27a73651f152578496f953ee0efb6787919",
+            "sha256": "sha256-ktZMNr/ELm+HmbH+IJ+Jm6gsK06WC7OfpdIF7ZsnuzU=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/tiann/KernelSU.git"
         },
-        "version": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20"
+        "version": "747fc27a73651f152578496f953ee0efb6787919"
     },
     "kernelsu-main-revision-code": {
         "cargoLock": null,
@@ -176,7 +176,7 @@
     },
     "susfs-android14-5_15": {
         "cargoLock": null,
-        "date": "2026-12-24",
+        "date": "2026-12-29",
         "extract": null,
         "name": "susfs-android14-5_15",
         "passthru": null,
@@ -186,13 +186,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "65b1bbeb2eceec20f877f4dc7ad181b8dbc46141",
-            "sha256": "sha256-DUf5aTOZUW3TSSF6E0ndfqmc6KfMHOeocngJgRIq7Qw=",
+            "rev": "9319c7cb4c79aec9275a2d29ec75543c817433b6",
+            "sha256": "sha256-Nc7u7uP1qlj877936stLvaeRoBUXKMmxkrK0voyFByo=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.com/simonpunk/susfs4ksu.git"
         },
-        "version": "65b1bbeb2eceec20f877f4dc7ad181b8dbc46141"
+        "version": "9319c7cb4c79aec9275a2d29ec75543c817433b6"
     },
     "wildplus-kernel-patches": {
         "cargoLock": null,
