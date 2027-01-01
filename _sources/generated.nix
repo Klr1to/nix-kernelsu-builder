@@ -56,17 +56,17 @@
   };
   kernelsu-main = {
     pname = "kernelsu-main";
-    version = "069328106328df363e33d6c0cbd66d4e8f181bed";
+    version = "0225fe2780312e9a8187eb289356c78da5551d86";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "069328106328df363e33d6c0cbd66d4e8f181bed";
+      rev = "0225fe2780312e9a8187eb289356c78da5551d86";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-IzCIf4W8JBbubANBHdBBXUhfm+WcGMzSOuP5uRTenUc=";
+      sha256 = "sha256-umV3ZOE1Mf4pyR3rst+Larr7YMkMZO5T9sRySHZH/L8=";
     };
-    date = "2026-12-30";
+    date = "2026-12-31";
   };
   kernelsu-main-revision-code = {
     pname = "kernelsu-main-revision-code";
@@ -78,20 +78,20 @@
   };
   kernelsu-next = {
     pname = "kernelsu-next";
-    version = "v3.4.2";
+    version = "v3.5.0";
     src = fetchgit {
       url = "https://github.com/KernelSU-Next/KernelSU-Next.git";
-      rev = "v3.4.2";
+      rev = "v3.5.0";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-/Y2u9/IVsba1EmfHVENXVd3K7wM65/bW7FYl76byfH0=";
+      sha256 = "sha256-rUxMhtWC72Zz890vQ1wY8wJxNWqFBcVhFR5XW32XRSQ=";
     };
   };
   kernelsu-next-revision-code = {
     pname = "kernelsu-next-revision-code";
-    version = "33355";
+    version = "33808";
     src = fetchurl {
       url = "https://example.com";
       sha256 = "sha256-Jd3yyIPg0ZWOqXHSeafk8P1EZyTuPbfbGdravUpi5IQ=";
@@ -111,28 +111,28 @@
   };
   susfs-android14-5_15 = {
     pname = "susfs-android14-5_15";
-    version = "9319c7cb4c79aec9275a2d29ec75543c817433b6";
+    version = "278ed555e73443a1f74b4cf8292c6cb863362a15";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "9319c7cb4c79aec9275a2d29ec75543c817433b6";
+      rev = "278ed555e73443a1f74b4cf8292c6cb863362a15";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Nc7u7uP1qlj877936stLvaeRoBUXKMmxkrK0voyFByo=";
+      sha256 = "sha256-3wyFQNDwvoUqZaua3gjCFKMw90y5gpEUGQUjxptjT68=";
     };
-    date = "2026-12-29";
+    date = "2026-12-31";
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
-    version = "7960104be8495dcd0a06a0a6c05cddfebc922827";
+    version = "340becc1f323aa8446670c82ccb4a9fc1091ba22";
     src = fetchFromGitHub {
       owner = "WildPlusKernel";
       repo = "kernel_patches";
-      rev = "7960104be8495dcd0a06a0a6c05cddfebc922827";
+      rev = "340becc1f323aa8446670c82ccb4a9fc1091ba22";
       fetchSubmodules = false;
-      sha256 = "sha256-LviNwZlKCeczJOdDyb6UIsAYfw4nNN3afZzLlA359Rk=";
+      sha256 = "sha256-e0Kfw4hWFbWSFHUn3e8otAo6SdVYYbBrV6KMSXqeCIg=";
     };
-    date = "2026-12-30";
+    date = "2026-12-31";
   };
 }
