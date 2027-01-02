@@ -85,7 +85,7 @@
     },
     "kernelsu-main": {
         "cargoLock": null,
-        "date": "2026-12-31",
+        "date": "2027-01-02",
         "extract": null,
         "name": "kernelsu-main",
         "passthru": null,
@@ -95,13 +95,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "0225fe2780312e9a8187eb289356c78da5551d86",
-            "sha256": "sha256-umV3ZOE1Mf4pyR3rst+Larr7YMkMZO5T9sRySHZH/L8=",
+            "rev": "0a032391a20567214ac2630fb7ac93df147ef9b2",
+            "sha256": "sha256-wzSxh0Obfg2x4eoq2TTnIfxoyynJn+5svwiVQNpy48s=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/tiann/KernelSU.git"
         },
-        "version": "0225fe2780312e9a8187eb289356c78da5551d86"
+        "version": "0a032391a20567214ac2630fb7ac93df147ef9b2"
     },
     "kernelsu-main-revision-code": {
         "cargoLock": null,
@@ -176,7 +176,7 @@
     },
     "susfs-android14-5_15": {
         "cargoLock": null,
-        "date": "2026-12-31",
+        "date": "2027-01-02",
         "extract": null,
         "name": "susfs-android14-5_15",
         "passthru": null,
@@ -186,17 +186,17 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "278ed555e73443a1f74b4cf8292c6cb863362a15",
-            "sha256": "sha256-3wyFQNDwvoUqZaua3gjCFKMw90y5gpEUGQUjxptjT68=",
+            "rev": "231016f8aab2c18294f8560066a9e083ce05382e",
+            "sha256": "sha256-svT3jJvEN/nmnI1hNh9EsaZ/XgpCp2JnxOeW8ph9pfE=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.com/simonpunk/susfs4ksu.git"
         },
-        "version": "278ed555e73443a1f74b4cf8292c6cb863362a15"
+        "version": "231016f8aab2c18294f8560066a9e083ce05382e"
     },
     "wildplus-kernel-patches": {
         "cargoLock": null,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "extract": null,
         "name": "wildplus-kernel-patches",
         "passthru": null,
@@ -208,11 +208,11 @@
             "name": null,
             "owner": "WildPlusKernel",
             "repo": "kernel_patches",
-            "rev": "340becc1f323aa8446670c82ccb4a9fc1091ba22",
-            "sha256": "sha256-e0Kfw4hWFbWSFHUn3e8otAo6SdVYYbBrV6KMSXqeCIg=",
+            "rev": "e7db60f8f7160fd61269c2fbd637a93d465e353c",
+            "sha256": "sha256-UJ7T4DeMIqqDtOcutLWl0gLw5GoaYr6xmauY36pLosg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "340becc1f323aa8446670c82ccb4a9fc1091ba22"
+        "version": "e7db60f8f7160fd61269c2fbd637a93d465e353c"
     }
 }

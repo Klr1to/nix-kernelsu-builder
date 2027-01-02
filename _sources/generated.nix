@@ -56,17 +56,17 @@
   };
   kernelsu-main = {
     pname = "kernelsu-main";
-    version = "0225fe2780312e9a8187eb289356c78da5551d86";
+    version = "0a032391a20567214ac2630fb7ac93df147ef9b2";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "0225fe2780312e9a8187eb289356c78da5551d86";
+      rev = "0a032391a20567214ac2630fb7ac93df147ef9b2";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-umV3ZOE1Mf4pyR3rst+Larr7YMkMZO5T9sRySHZH/L8=";
+      sha256 = "sha256-wzSxh0Obfg2x4eoq2TTnIfxoyynJn+5svwiVQNpy48s=";
     };
-    date = "2026-12-31";
+    date = "2027-01-02";
   };
   kernelsu-main-revision-code = {
     pname = "kernelsu-main-revision-code";
@@ -111,28 +111,28 @@
   };
   susfs-android14-5_15 = {
     pname = "susfs-android14-5_15";
-    version = "278ed555e73443a1f74b4cf8292c6cb863362a15";
+    version = "231016f8aab2c18294f8560066a9e083ce05382e";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "278ed555e73443a1f74b4cf8292c6cb863362a15";
+      rev = "231016f8aab2c18294f8560066a9e083ce05382e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-3wyFQNDwvoUqZaua3gjCFKMw90y5gpEUGQUjxptjT68=";
+      sha256 = "sha256-svT3jJvEN/nmnI1hNh9EsaZ/XgpCp2JnxOeW8ph9pfE=";
     };
-    date = "2026-12-31";
+    date = "2027-01-02";
   };
   wildplus-kernel-patches = {
     pname = "wildplus-kernel-patches";
-    version = "340becc1f323aa8446670c82ccb4a9fc1091ba22";
+    version = "e7db60f8f7160fd61269c2fbd637a93d465e353c";
     src = fetchFromGitHub {
       owner = "WildPlusKernel";
       repo = "kernel_patches";
-      rev = "340becc1f323aa8446670c82ccb4a9fc1091ba22";
+      rev = "e7db60f8f7160fd61269c2fbd637a93d465e353c";
       fetchSubmodules = false;
-      sha256 = "sha256-e0Kfw4hWFbWSFHUn3e8otAo6SdVYYbBrV6KMSXqeCIg=";
+      sha256 = "sha256-UJ7T4DeMIqqDtOcutLWl0gLw5GoaYr6xmauY36pLosg=";
     };
-    date = "2026-12-31";
+    date = "2027-01-01";
   };
 }
